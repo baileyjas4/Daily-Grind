@@ -1,0 +1,20 @@
+What is the difference between res.send() and res.sendFile()? When would you use one over the other?
+Res.send
+Sends data directly to the client.
+What it’s used for:
+Strings (HTML, text)
+JSON objects
+Arrays
+Numbers
+
+Res. SendFile  Sends an actual file from your file system.
+
+When to use it:
+Serving HTML files
+Sending PDFs, images, or downloads
+Serving static frontend pages from Express
+
+Why is the path module necessary when serving files? What could go wrong if you just used a relative path like 'public/index.html'?
+
+
+How would you add a third page (e.g., a menu page) to this server? What steps would you take?
